@@ -1,0 +1,3 @@
+Hello world!!My name is Njunge 
+I am learning git and git hub using ubuntu
+Thus is my first file
